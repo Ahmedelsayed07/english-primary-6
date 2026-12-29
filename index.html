@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English Primary 6</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;900&display=swap">
+<style>
+@font-face{font-family:Majalla;font-weight:400;src:local("Sakkal Majalla"),local("Majalla")}
+@font-face{font-family:Majalla;font-weight:700;src:local("Sakkal Majalla"),local("Majalla")}
+:root{--bg:#F5F5F7;--card:#fff;--ink:#1D1D1F;--mut:#6E6E73;--blue:#0071E3;--pur:#7A3FE0;--red:#E0533D;--grn:#00A86B;--org:#F28C28;--yel:#FFC400;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Majalla,serif;font-size:23px;line-height:1.5;overflow-x:hidden}
+.en{font-family:'Inter Tight',sans-serif;direction:ltr;unicode-bidi:isolate}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px 150px}
+button{font:inherit;cursor:pointer;border:0;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+header{text-align:center;padding:26px 0 8px;position:relative}
+h1{font-family:'Inter Tight',sans-serif;direction:ltr;font-weight:900;font-size:clamp(38px,10vw,66px);letter-spacing:-.04em;line-height:1;margin:0}
+.grad{background:linear-gradient(90deg,var(--org),var(--red),var(--pur));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-weight:700;font-size:26px;margin:6px 0 0}
+.total{display:inline-block;background:var(--card);border-radius:99px;padding:4px 20px;font-weight:700;margin-top:10px}
+h2{font-family:'Inter Tight',sans-serif;direction:ltr;text-align:right;font-weight:900;font-size:30px;letter-spacing:-.03em;margin:22px 0 10px}
+h2 small{display:block;font-family:Majalla;font-size:22px;font-weight:700;color:var(--mut);letter-spacing:0;direction:rtl}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.lc{background:var(--card);border-radius:26px;padding:18px;text-align:right;transition:.25s;animation:in .5s both;min-height:150px;display:flex;flex-direction:column;gap:2px}
+.lc:hover{transform:translateY(-5px) rotate(-1deg);box-shadow:0 14px 30px rgba(0,0,0,.1)}
+.lc .em{font-size:46px;line-height:1.1}
+.lc b{font-family:'Inter Tight',sans-serif;direction:ltr;text-align:right;font-size:20px;font-weight:900}
+.lc span{color:var(--mut);font-size:20px}
+.lc .st{margin-top:auto;font-size:22px;letter-spacing:2px}
+.lc.soon{opacity:.5;cursor:default}
+@keyframes in{from{opacity:0;transform:translateY(24px) scale(.95)}}
+/* lesson */
+.topbar{display:flex;align-items:center;gap:10px;padding:14px 0 8px;position:sticky;top:0;background:var(--bg);z-index:5}
+.back{background:var(--card);border-radius:99px;min-width:48px;height:48px;font-size:22px;font-weight:700;padding:0 16px}
+.pb{flex:1;height:12px;background:#e3e3e8;border-radius:99px;overflow:hidden}
+.pb div{height:100%;width:0;background:linear-gradient(90deg,var(--grn),var(--blue));transition:width .4s}
+.step{background:var(--card);border-radius:28px;padding:20px;animation:in .45s both}
+.step h3{font-family:'Inter Tight',sans-serif;direction:ltr;text-align:right;font-weight:900;font-size:26px;margin:0 0 4px;letter-spacing:-.02em}
+.hint{color:var(--mut);margin:0 0 12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.fc{background:var(--bg);border-radius:20px;padding:12px 8px;text-align:center;min-height:132px;transition:transform .4s;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.fc:active{transform:scale(.94)}
+.fc .em{font-size:42px;line-height:1.15}
+.fc b{font-family:'Inter Tight',sans-serif;direction:ltr;font-size:17px;font-weight:900}
+.fc i{font-style:normal;font-weight:700;color:var(--pur);font-size:21px;opacity:0;transition:.3s}
+.fc.open{background:#F1EAFF}.fc.open i{opacity:1}
+.box{background:var(--bg);border-radius:18px;padding:12px 16px;margin:8px 0}
+.box .e{font-family:'Inter Tight',sans-serif;direction:ltr;text-align:left;font-weight:700;font-size:19px;display:block}
+.sp{display:inline-flex;align-items:center;background:var(--ink);color:#fff;border-radius:99px;padding:4px 16px;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:15px;min-height:40px;margin-top:6px}
+table{width:100%;border-collapse:collapse;direction:ltr;font-family:'Inter Tight',sans-serif;font-size:17px;font-weight:700}
+td{padding:8px 10px;border-bottom:1px solid #e3e3e8;text-align:left}
+td:last-child{font-family:Majalla;font-size:21px;text-align:right;direction:rtl}
+.q{font-family:'Inter Tight',sans-serif;direction:ltr;text-align:left;font-weight:900;font-size:22px;margin:0 0 12px}
+.q.ar{font-family:Majalla;direction:rtl;text-align:right;font-size:26px}
+.opts{display:grid;gap:8px}
+.op{background:var(--bg);border-radius:16px;padding:12px 16px;font-family:'Inter Tight',sans-serif;direction:ltr;text-align:left;font-weight:700;font-size:19px;min-height:52px;transition:.2s}
+.op:hover{background:#e8e8ed}
+.op.ok{background:#D5F5E3;animation:yes .5s}.op.no{background:#FBD9D3;animation:shake .4s}
+@keyframes yes{50%{transform:scale(1.05)}}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.why{margin-top:10px;font-weight:700;min-height:34px}
+.slots,.bank{display:flex;flex-wrap:wrap;gap:8px;direction:ltr;min-height:56px;padding:8px;border-radius:16px}
+.slots{background:var(--bg);border:2px dashed #c7c7cc;margin-bottom:10px}
+.chip{background:var(--blue);color:#fff;border-radius:12px;padding:8px 14px;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:19px;min-height:44px;animation:in .3s both}
+.slots .chip{background:var(--ink)}
+.next{display:block;width:100%;margin-top:14px;background:var(--blue);color:#fff;border-radius:99px;padding:10px;font-weight:700;font-size:26px;min-height:56px;transition:.2s}
+.next:disabled{background:#c7c7cc;cursor:default}
+.next:not(:disabled):hover{transform:scale(1.03)}
+.fin{text-align:center}
+.fin .big{font-size:64px;letter-spacing:6px;animation:yes .8s}
+/* mascot */
+.mas{position:fixed;bottom:8px;left:6px;z-index:10;display:flex;align-items:flex-end;gap:6px;pointer-events:none;max-width:calc(100vw - 12px)}
+.mas img{height:132px;pointer-events:auto;cursor:pointer;animation:fl 3s ease-in-out infinite;filter:drop-shadow(0 8px 10px rgba(0,0,0,.2));transform-origin:50% 100%}
+.mas img.jump{animation:jp .7s cubic-bezier(.3,1.6,.5,1)}
+.mas img.talk{animation:tk .3s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px)}}
+@keyframes jp{30%{transform:translateY(-40px) rotate(5deg)}}
+@keyframes tk{50%{transform:scale(1.03,.96) rotate(2deg)}}
+.bub{background:var(--card);border-radius:20px 20px 20px 4px;padding:8px 16px;font-weight:700;font-size:21px;box-shadow:0 8px 24px rgba(0,0,0,.12);margin-bottom:60px;animation:in .35s both}
+.conf{position:fixed;top:-20px;font-size:26px;z-index:50;pointer-events:none;animation:fall 2.6s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+footer{text-align:center;color:var(--mut);font-size:17px;margin-top:26px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<div class="mas"><img id="mas" src="mascot.webp" alt="السنجاب المدرب" tabindex="0"><div class="bub" id="bub" aria-live="polite"></div></div>
+<script>
+const $=s=>document.querySelector(s),E=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+const app=$('#app'),mas=$('#mas'),bub=$('#bub');
+function say(t){bub.textContent=t;bub.style.animation='none';bub.offsetWidth;bub.style.animation=''}
+function jump(){mas.classList.remove('jump');mas.offsetWidth;mas.classList.add('jump');setTimeout(()=>mas.classList.remove('jump'),700)}
+let V=null;function pv(){try{const v=speechSynthesis.getVoices().filter(v=>/en[-_]US/i.test(v.lang));V=v.find(x=>/Samantha|Google US English|Aaron|Evan|Ava|Jenny|Aria/i.test(x.name))||v[0]||null}catch(e){}}pv();try{speechSynthesis.onvoiceschanged=pv}catch(e){}
+function speak(t,r){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';if(V)u.voice=V;u.rate=r||.82;u.pitch=1.15;const T=x=>mas.classList.toggle('talk',!!x);u.onstart=()=>T(1);u.onend=u.onerror=()=>T(0);speechSynthesis.speak(u)}catch(e){}}
+const good=[['Great job!','برافو عليك! 👏'],['Awesome!','ممتاز! 🌟'],['You got it!','صح! 💪'],['Well done!','شاطر! 🧡']];
+mas.onclick=()=>{jump();const g=good[Math.random()*4|0];say(g[1]);speak(g[0],1)};
+function party(){for(let k=0;k<26;k++){const c=E('span','conf','🎉⭐🧡🌰'.match(/./gu)[k%4]);c.style.left=Math.random()*100+'vw';c.style.animationDelay=Math.random()*.8+'s';document.body.append(c);setTimeout(()=>c.remove(),3600)}}
+let save={};try{save=JSON.parse(localStorage.getItem('p6-stars')||'{}')}catch(e){}
+
+/* ===== المحتوى: Unit 1 ===== */
+const PS=`<p>بنستخدم <b>المضارع البسيط</b> لما نتكلم عن حاجة بنعملها دايمًا أو كل يوم (عادة أو روتين).</p>
+<table><tr><td>I / You / We / They <b style="color:var(--blue)">visit</b></td><td>الفعل زي ما هو</td></tr><tr><td>He / She / It <b style="color:var(--red)">visits</b></td><td>بنزوّد s في آخر الفعل</td></tr><tr><td>They <b>don't</b> play · He <b>doesn't</b> play</td><td>النفي</td></tr><tr><td><b>Do</b> they play? · <b>Does</b> he play?</td><td>السؤال</td></tr></table>
+<p style="margin:8px 0 0">خلي بالك: بعد <b class="en">doesn't</b> و <b class="en">Does</b> الفعل بيرجع من غير s. وكلمة <b class="en">have</b> بتبقى <b class="en">has</b> مع he / she / it.</p>`;
+const U=[{t:'A Day in Egypt',ar:'يوم في مصر',em:'🏺',s:[
+ {k:'words',w:[['buy souvenirs','يشتري تذكارات','🛍️'],['make furniture','يصنع أثاث','🪑'],['play music','يعزف موسيقى','🎻'],['walk to a museum','يمشي لمتحف','🏛️'],['visit ancient sites','يزور أماكن أثرية','🏺'],['take photos','يلتقط صور','📸'],['necklace','عُقد','📿'],['coins','عملات معدنية','🪙']]},
+ {k:'info',h:'The story 📖',html:'<p>ماجد وعيلته قضّوا يوم جميل في مصر. تعالى نشوف عملوا إيه:</p>',e:[['They buy souvenirs from the market.','اشتروا تذكارات من السوق: شنط ولمبات وأساور وعُقد ملوّن.'],['They walk to a small museum.','مشيوا لمتحف صغير فيه عملات وهدوم وأدوات قديمة.'],['In the evening, they visit the ancient sites.','بالليل زاروا الأماكن الأثرية واتعلموا عن تاريخ مصر.'],['Carpenters make furniture in Damietta.','معلومة: النجارين في دمياط بيصنعوا الأثاث.']]},
+ {k:'quiz',q:[['We ___ souvenirs from Khan El Khalili.',['buy','visit','make'],0,'buy = يشتري. التذكارات بنشتريها.'],['Tourists come to Egypt to ___ the ancient sites.',['make','visit','buy'],1,'visit = يزور. السياح بيزوروا الآثار.'],['Carpenters ___ furniture in Damietta.',['take','play','make'],2,'make = يصنع. النجار بيصنع الأثاث.'],['What do they see in the small museum?',['Old coins, clothes and tools','Fish and dolphins','Cars and buses'],0,'في المتحف: عملات وهدوم وأدوات قديمة.'],["Maged's sister chooses a colorful ___.",['coin','necklace','skirt'],1,'necklace = عُقد.']]},
+ {k:'order',s:['We buy souvenirs from the market.','Tourists take photos of ancient sites.']}]},
+{t:'Ras Mohamed National Park',ar:'محمية رأس محمد',em:'🐠',s:[
+ {k:'words',w:[['coral reefs','شعاب مرجانية','🪸'],['snorkel','يغطس بالأنبوب','🤿'],['landscape','منظر طبيعي','🏞️'],['protected area','محمية طبيعية','🛡️'],['marine life','الحياة البحرية','🐠'],['mangrove trees','أشجار المانجروف','🌳'],['clean and safe','نضيف وآمن','✨'],['Bedouins','البدو','⛺']]},
+ {k:'info',h:'About Ras Mohamed 🌊',html:'<p>رأس محمد محمية طبيعية مشهورة. دي أهم المعلومات عنها:</p>',e:[['Ras Mohamed is in the south of Sinai.','رأس محمد في جنوب سيناء.'],['People swim, snorkel and dive there.','الناس بتعوم وتغطس هناك.'],['You can see sea turtles and dolphins.','تقدر تشوف سلاحف بحرية ودلافين.'],['It is a protected area.','هي محمية، يعني لازم نحافظ على البحر والحيوانات.'],['Bedouins live near the park.','البدو عايشين قريب من المحمية.']]},
+ {k:'info',h:'Grammar: Present Simple ⏰',html:PS,e:[['People visit Ras Mohamed every year.','الناس بتزور رأس محمد كل سنة.'],['She always takes photos of nature.','هي دايمًا بتصوّر الطبيعة.'],["She doesn't study in the afternoon.",'هي مش بتذاكر بعد الضهر.'],['Does the park help protect nature?','هل المحمية بتساعد في حماية الطبيعة؟']]},
+ {k:'quiz',q:[['Ras Mohamed is in the ___ of Sinai.',['north','south','west'],1,'south = جنوب.'],['The park ___ many kinds of animals and plants.',['have','has','having'],1,'The park = it، يبقى has.'],['She always ___ photos of nature.',['take','takes','taking'],1,'She + فعل + s.'],['Bedouins ___ near Ras Mohamed.',['live','lives','living'],0,'Bedouins = they، الفعل من غير s.'],['___ Basil and Nader go to work by car?',['Does','Do','Is'],1,'اتنين = they، يبقى Do.'],['She ___ study in the afternoon.',["don't","doesn't","isn't"],1,"She في النفي = doesn't."],['Ras Mohamed is a dangerous area.',['True','False'],1,'غلط. هي مكان جميل وآمن ومحمي.']]},
+ {k:'order',s:['People visit Ras Mohamed every year.','The sea is full of colorful fish.','She is always active and happy.']}]},
+{t:'Around Egypt',ar:'جولة في قرى مصر',em:'🎣',s:[
+ {k:'words',w:[['accompany','يرافق / يروح مع','🚶'],['looms','أنوال النسيج','🧵'],['fishing net','شبكة صيد','🕸️'],['dye','يصبغ','🎨'],['fishermen','صيادين','🎣'],['harvest','يحصد','🌾'],['spin','يغزل','🧶'],['weave','ينسج','🧺']]},
+ {k:'info',h:'Four villages 🏘️',html:'<p>أربع أصحاب، كل واحد من قرية مصرية مشهورة بشغلانة:</p>',e:[['In Ezbet El Borg in Damietta, people are fishermen.','أمينة من عزبة البرج في دمياط، والناس هناك صيادين.'],['In Shakhlouba in Kafr El Sheikh, people fish using small fishing nets.','عمر من شخلوبة في كفر الشيخ، وبيصطادوا بشبك صغير.'],['In Qutur in Gharbia, farmers harvest the crops.','سلمى من قطور في الغربية، والفلاحين بيحصدوا المحاصيل.'],['In Bashandi in the New Valley, families spin wool and weave it on looms.','حسن من بشندي في الوادي الجديد، وأهله بيغزلوا الصوف وينسجوه على الأنوال.']]},
+ {k:'words',h:'Pronunciation: the /air/ sound 🔊',hint:'افتح بُقك شوية وقول "إيه" وبعدها r. دوس على كل كلمة واسمعها، وقولها بصوت عالي.',w:[['bear','دب','🐻'],['stare','يحدّق','👀'],['square','ميدان / مربع','⬛'],['scared','خايف','😨'],['wear','يلبس','👕'],['airport','مطار','✈️']]},
+ {k:'quiz',q:[['To go somewhere with another person:',['dye','accompany','harvest'],1,'accompany = يرافق.'],['Machines for making cloth or carpets:',['looms','coins','nets'],0,'looms = الأنوال.'],["In Amina's village, people are ___.",['farmers','fishermen','carpenters'],1,'عزبة البرج مشهورة بالصيد.'],["Hassan's family ___ wool and weaves it on looms.",['spins','harvests','dyes'],0,'spin = يغزل الصوف.'],['Which word has the /air/ sound?',['ladder','hare','hammer'],1,'hare بتتنطق زي hair.'],['Which word has the /air/ sound?',['purse','nurse','pear'],2,'pear بتتنطق زي bear.']]}]},
+{t:'A Day in My School',ar:'يوم في مدرستي',em:'🏫',s:[
+ {k:'words',w:[['pack schoolbag','يجهّز الشنطة','🎒'],['salute the flag','يحيّي العلم','🇪🇬'],['national anthem','النشيد الوطني','🎵'],['take out books','يطلّع الكتب','📚'],['break','فسحة','🥪'],['tricky','صعب شوية','🤔'],['typical','عادي / معتاد','📅'],['tired','تعبان','😴']]},
+ {k:'info',h:"Fady's school day 🕢",html:'<p>فادي بعت إيميل لصاحبه مارك يحكيله عن يومه في المدرسة:</p>',e:[['I wake up around 6:30 a.m.','بصحى حوالي 6:30 الصبح.'],['We start by saluting the flag and singing the national anthem.','بنبدأ بتحية العلم والنشيد الوطني.'],['Our first subject is usually Arabic.','أول حصة غالبًا عربي.'],['At around 10:15, we have a short break.','الساعة 10:15 عندنا فسحة قصيرة.'],['My favorite subject is P.E.','مادتي المفضلة الألعاب.'],['The school day ends at 1:30 p.m.','اليوم الدراسي بيخلص 1:30.']]},
+ {k:'info',h:'How to write an informal email ✉️',html:`<p>الإيميل لصاحبك بيبقى بسيط وودود. دي أجزاؤه بالترتيب:</p><table><tr><td>To: mark@...</td><td>عنوان اللي هتبعتله</td></tr><tr><td>Subject</td><td>موضوع الإيميل</td></tr><tr><td>Hi Mark,</td><td>تحية بسيطة</td></tr><tr><td>The body</td><td>الكلام نفسه بالتفاصيل</td></tr><tr><td>Bye for now,</td><td>ختام ودود</td></tr><tr><td>Fady</td><td>اسمك</td></tr></table><p style="margin:8px 0 0">في الإيميل لصاحبك بنستخدم كلمات بسيطة واختصارات زي <b class="en">I'm</b>:</p><table><tr><td>Hi → Hello</td><td>أهلًا</td></tr><tr><td>typical → normal</td><td>عادي</td></tr><tr><td>chat → talk</td><td>يتكلم</td></tr><tr><td>try my best → work hard</td><td>أعمل اللي عليّا</td></tr></table>`,e:[]},
+ {k:'quiz',q:[['In the morning, students sing the national ___.',['song','anthem','poem'],1,'national anthem = النشيد الوطني.'],["Fady's first subject is usually ___.",['English','math','Arabic'],2,'أول حصة عربي.'],['At 10:15, students have a short ___.',['break','lesson','walk'],0,'break = فسحة.'],['Fady usually feels a bit ___ after school.',['worried','tired','quiet'],1,'tired = تعبان.'],['"chat" means:',['talk','eat','run'],0,'chat = talk.'],['Which one starts an informal email?',['Dear Sir,','Hi Mark,','To whom it may concern,'],1,'لصاحبك تقول Hi.']]},
+ {k:'order',s:['We start by saluting the flag.','My favorite subject is P.E.']}]},
+{t:'Quick Review',ar:'مراجعة الوحدة',em:'🏆',s:[
+ {k:'info',h:'Before the test 📝',html:'<p>دي مراجعة سريعة على الوحدة كلها. وفي التعبير، لما تكتب عن قريتك أو مدينتك، اكتب:</p><table><tr><td>Name of the place</td><td>اسم المكان</td></tr><tr><td>Daily life</td><td>الناس بتعمل إيه كل يوم</td></tr><tr><td>Places</td><td>أماكن فيها: مدارس، محلات، أسواق</td></tr><tr><td>Something special</td><td>حاجة مشهورة بيها</td></tr><tr><td>Your feelings</td><td>شعورك ناحيتها</td></tr></table>',e:[['I live in a small and beautiful city.','أنا عايش في مدينة صغيرة وجميلة.'],['People wake up early and go to work.','الناس بتصحى بدري وتروح الشغل.'],['It is famous for nice clothes and carpets.','مشهورة بالهدوم والسجاد.'],['I love my city.','أنا بحب مدينتي.']]},
+ {k:'quiz',q:[['What time ___ you usually go to bed?',['do','does','are'],0,'you = Do.'],['We ___ the library every Friday.',['visits','visit','visiting'],1,'We + الفعل من غير s.'],['My sister ___ volleyball with her school team.',['play','plays','playing'],1,'My sister = she، يبقى plays.'],['Ahmed ___ vegetables, but he eats fruit.',["don't like","doesn't like","isn't like"],1,"Ahmed = he، النفي doesn't."],['Their grandmother always ___ dinner for the family.',['cook','cooks','cooking'],1,'grandmother = she.'],['A tool used to catch fish:',['fishing net','loom','necklace'],0,'fishing net = شبكة صيد.'],['Ras Mohamed is a ___ area.',['dangerous','protected','noisy'],1,'protected = محمية.'],['People from all over the world ___ Egypt.',['visits','visit','visiting'],1,'People = they.']]},
+ {k:'order',s:['Does the park help protect nature?','My sister plays volleyball every week.']}]}];
+
+/* ===== المحرّك ===== */
+function stars(n){return '⭐'.repeat(n)+'<span style="filter:grayscale(1);opacity:.25">'+'⭐'.repeat(3-n)+'</span>'}
+function home(){app.innerHTML='';scrollTo(0,0);
+  const tot=U.reduce((a,_,i)=>a+(save[i]||0),0);
+  app.append(E('header','',`<h1>English <span class="grad">Primary 6</span></h1><p class="lead">اتعلم دروس الإنجليزي باللعب، خطوة خطوة</p><div class="total">نجومك: ${tot} من ${U.length*3} ⭐</div>`));
+  app.append(E('h2','','Unit 1 · Amazing Places in Egypt<small>الوحدة الأولى: أماكن مدهشة في مصر</small>'));
+  const g=E('div','grid');U.forEach((l,i)=>{const b=E('button','lc',`<span class="em">${l.em}</span><b>Lesson ${i+1} · ${l.t}</b><span>${l.ar}</span><span class="st">${stars(save[i]||0)}</span>`);b.style.animationDelay=i*.07+'s';b.onclick=()=>lesson(i);g.append(b)});app.append(g);
+  app.append(E('h2','','More units<small>باقي الوحدات قريبًا</small>'));
+  const g2=E('div','grid');['Unit 2 · Our Nature','Unit 3','Unit 4','Unit 5','Unit 6'].forEach(t=>g2.append(E('div','lc soon',`<span class="em">🔒</span><b>${t}</b><span>قريبًا</span>`)));app.append(g2);
+  app.append(E('footer','','<span class="en">Corporate Hacks Academy</span> · منهج الصف السادس الابتدائي، الترم الأول'));
+  say(tot?'كمّل يا بطل! اختار درس 👇':'أهلًا! اختار أول درس ونبدأ 👋')}
+
+function lesson(li){const L=U[li];let si=0,right=0,total=0;app.innerHTML='';scrollTo(0,0);
+  const top=E('div','topbar','<button class="back" aria-label="رجوع">→</button><div class="pb"><div></div></div>');top.firstChild.onclick=home;app.append(top);
+  const hold=E('div');app.append(hold);
+  function next(){si++;top.querySelector('.pb div').style.width=si/L.s.length*100+'%';si<L.s.length?show():finish()}
+  function nb(dis){const b=E('button','next',si==L.s.length-1?'خلّصت الدرس ✓':'التالي ←');b.disabled=!!dis;b.onclick=next;return b}
+  function show(){const S=L.s[si];hold.innerHTML='';scrollTo(0,0);const d=E('div','step');hold.append(d);
+    if(S.k=='words'){d.append(E('h3','',S.h||'New words 🔤'),E('p','hint',S.hint||'دوس على كل كارت عشان تسمع الكلمة وتشوف معناها. افتحهم كلهم.'));
+      const c=E('div','cards'),n=nb(1);let op=0;S.w.forEach(w=>{const f=E('button','fc',`<span class="em">${w[2]}</span><b>${w[0]}</b><i>${w[1]}</i>`);f.onclick=()=>{speak(w[0],.75);if(!f.classList.contains('open')){f.classList.add('open');if(++op==S.w.length){n.disabled=false;jump();say('حفظت الكلمات! 👏')}}};c.append(f)});d.append(c,n);say('دوس على الكروت واسمع 🔊')}
+    if(S.k=='info'){d.append(E('h3','',S.h));d.append(E('div','',S.html));S.e.forEach(x=>{const b=E('div','box',`<span class="e">${x[0]}</span>${x[1]}<br>`);const p=E('button','sp','🔊 Listen');p.onclick=()=>speak(x[0]);b.append(p);d.append(b)});d.append(nb());say('اقرا واسمع كويس 👀')}
+    if(S.k=='quiz'){let qi=0;const draw=()=>{const Q=S.q[qi];d.innerHTML='';d.append(E('h3','',`Quiz · ${qi+1} / ${S.q.length}`),E('p','q',Q[0]));const o=E('div','opts'),w=E('div','why'),n=E('button','next',qi==S.q.length-1?(si==L.s.length-1?'خلّصت الدرس ✓':'التالي ←'):'السؤال اللي بعده ←');n.disabled=true;let first=true;
+        n.onclick=()=>{if(++qi<S.q.length)draw();else next()};
+        Q[1].forEach((t,k)=>{const b=E('button','op',t);b.onclick=()=>{if(n.disabled===false)return;if(k==Q[2]){b.classList.add('ok');w.textContent='✅ '+Q[3];if(first)right++;total++;n.disabled=false;jump();const g=good[Math.random()*4|0];say(g[1]);speak(g[0],1)}else{b.classList.add('no');first=false;w.textContent='❌ جرّب تاني';say('قرّبت! فكّر تاني 🤔')}};o.append(b)});d.append(o,w,n)};draw();say('وقت الأسئلة! 🎯')}
+    if(S.k=='order'){let qi=0;const draw=()=>{const T=S.s[qi],W=T.split(' ');d.innerHTML='';d.append(E('h3','',`Build the sentence · ${qi+1} / ${S.s.length}`),E('p','hint','دوس على الكلمات بالترتيب الصح عشان تكوّن الجملة. دوس على الكلمة فوق لو عايز ترجّعها.'));
+        const sl=E('div','slots'),bk=E('div','bank'),w=E('div','why'),n=E('button','next',qi==S.s.length-1?(si==L.s.length-1?'خلّصت الدرس ✓':'التالي ←'):'الجملة اللي بعدها ←');n.disabled=true;let first=true;n.onclick=()=>{if(++qi<S.s.length)draw();else next()};
+        const check=()=>{if(sl.children.length<W.length)return;const got=[...sl.children].map(c=>c.textContent).join(' ');if(got==T){w.textContent='✅ جملة صح!';if(first)right++;total++;n.disabled=false;[...sl.children].forEach(c=>c.disabled=true);jump();speak(T);say('برافو! 👏')}else{first=false;w.textContent='❌ الترتيب مش مظبوط، رجّع الكلمات وجرّب تاني';say('قرّبت! 🤔')}};
+        W.map((x,i)=>[x,Math.sin(i*7.3+qi)]).sort((a,b)=>a[1]-b[1]).forEach(([x])=>{const c=E('button','chip',x);c.onclick=()=>{(c.parentNode==bk?sl:bk).append(c);w.textContent='';check()};bk.append(c)});d.append(sl,bk,w,n)};draw();say('رتّب الكلمات 🧩')}}
+  function finish(){const st=total?(right/total>=.85?3:right/total>=.6?2:1):3;save[li]=Math.max(save[li]||0,st);try{localStorage.setItem('p6-stars',JSON.stringify(save))}catch(e){}
+    hold.innerHTML='';const d=E('div','step fin',`<div class="big">${stars(st)}</div><h3 style="text-align:center">Lesson complete!</h3><p>جاوبت صح من أول مرة على ${right} من ${total} 🎯</p>`);
+    const a=E('button','next','الدرس اللي بعده ←'),b=E('button','next','رجوع للدروس');b.style.background='var(--ink)';b.onclick=home;if(li<U.length-1){a.onclick=()=>lesson(li+1);d.append(a)}d.append(b);hold.append(d);party();jump();say('خلّصت الدرس يا بطل! 🏆');speak('Amazing! You finished the lesson!',1)}
+  show()}
+home();
+</script>
+</body>
+</html>
